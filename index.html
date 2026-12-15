@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dayana Espinosa | Portafolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Barra de Navegación Profesional -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#inicio" class="logo">DAYANA<span>.</span></a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">INICIO</a>
+                <a href="#sobre-mi" class="nav-link">SOBRE MÍ</a>
+                <a href="#destacados" class="nav-link">DESTACADOS</a>
+                <a href="#servicios" class="nav-link">SERVICIOS</a>
+                <a href="#portafolio" class="nav-link">PORTAFOLIO</a>
+            </nav>
+
+            <div class="nav-right-elements">
+                <div class="mini-clock" id="miniClock">
+                    <i class="fa-regular fa-clock"></i> <span id="clockTime">--:--:--</span>
+                </div>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Hero (Inicio) -->
+    <section class="hero" id="inicio">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>ESTO ES LO QUE CREO</h1>
+                <h2>Y apenas es el comienzo</h2>
+                <div class="hero-buttons">
+                    <a href="#portafolio" class="btn btn-primary">Explorar Portafolio <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-card">
+                <div class="image-wrapper">
+                    <img id="portraitImg" src="./imagenes/retrato-animado.png.png" alt="Retrato Dayana">
+                </div>
+                <button class="btn-portrait" id="togglePortraitBtn">Ver retrato real</button>
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <!-- Sección Sobre Mí -->
+    <section class="section sobre-mi" id="sobre-mi">
+        <div class="container">
+            <div class="section-tag">— SOBRE MÍ • PERFIL PROFESIONAL</div>
+
+            <!-- Parte Superior: Foto y Descripción -->
+            <div class="about-grid">
+                <div class="about-avatars">
+                    <div class="avatar-container real-avatar-box">
+                        <img src="./imagenes/cara1.png" alt="Retrato Dayana">
+
+                        <div class="status-badge-pro">
+                            <span class="location-pulse-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            <div class="status-text">
+                                <small>UBICACIÓN</small>
+                                <strong>IBAGUÉ, TOLIMA</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-info">
+                    <h2 class="about-title">DAYANA ESPINOSA</h2>
+                    <br>
+                    <p class="about-desc">
+                        Un gusto saludarte, soy estudiante de producción multimedia. Me gusta capturar momentos únicos a
+                        través del lente y perfeccionándolos con la edición fotográfica. Además, doy vida a historias
+                        mediante la ilustración de personajes y la animación básica. Explora mi portafolio y descubre
+                        arte de mi proceso creativo.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Parte Media: Programas (Sin recuadro grande) -->
+            <div class="programs-section">
+                <br>
+                <div class="toolkit-grid">
+                    <div class="tool-card">
+                        <div class="tool-badge">Ps</div>
+                        <h3>Adobe Photoshop</h3>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-badge">Ai</div>
+                        <h3>Adobe Illustrator</h3>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-badge">Lr</div>
+                        <h3>Adobe Lightroom</h3>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-badge">An</div>
+                        <h3>Adobe Animate</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parte Inferior: Redes y Contacto -->
+            <div class="contact-section-bottom">
+                <br>
+                <div class="contact-badges-row">
+                    <!-- Instagram -->
+                    <a href="https://instagram.com/_daye_28" target="_blank" class="cyber-card">
+                        <div class="cyber-icon-box">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <div class="c-text">
+                            <small>INSTAGRAM</small>
+                            <strong>@_daye_28</strong>
+                        </div>
+                        <div class="cyber-corner"></div>
+                    </a>
+
+                    <!-- Email -->
+                    <a href="mailto:dayanaespinosa2803@gmail.com" class="cyber-card">
+                        <div class="cyber-icon-box">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="c-text">
+                            <small>EMAIL</small>
+                            <strong>dayanaespinosa2803@gmail.com</strong>
+                        </div>
+                        <div class="cyber-corner"></div>
+                    </a>
+
+                    <!-- Teléfono -->
+                    <a href="tel:+573204900286" class="cyber-card">
+                        <div class="cyber-icon-box">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="c-text">
+                            <small>TELÉFONO</small>
+                            <strong>(+57) 3204900286</strong>
+                        </div>
+                        <div class="cyber-corner"></div>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- DESTACADOS -->
+    <section class="section destacados-section" id="destacados">
+        <div class="container">
+
+            <div class="section-tag">— DESTACADOS</div>
+            <h2 class="section-main-title">PROYECTOS RECIENTES</h2>
+
+            <div class="featured-grid">
+
+                <!-- DESTACADO 01 -->
+                <article class="featured-card" data-portfolio-index="0" data-modal-index="1">
+
+                    <div class="featured-image">
+                        <img src="./imagenes/ilustramaray2.jpg" alt="Ilustración Maray">
+
+                        <div class="featured-overlay">
+                            <span>VER PROYECTO</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+
+                        <div class="featured-number">01</div>
+                    </div>
+
+                    <div class="featured-info">
+                        <span class="featured-category">ILUSTRACIÓN</span>
+
+                        <h3>Maray Versión Uno</h3>
+
+                        <p>
+                            Diseño de personaje para animación 2D,
+                            con modelo ortográfico y expresiones faciales.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTACADO 02 -->
+                <article class="featured-card" data-portfolio-index="3" data-modal-index="16">
+
+                    <div class="featured-image">
+                        <img src="./imagenes/nscarretera.jpg" alt="Fotografía carretera">
+
+                        <div class="featured-overlay">
+                            <span>VER PROYECTO</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+
+                        <div class="featured-number">02</div>
+                    </div>
+
+                    <div class="featured-info">
+                        <span class="featured-category">FOTOGRAFÍA</span>
+
+                        <h3>Carretera y Libertad</h3>
+
+                        <p>
+                            Tríptico fotográfico inspirado en carretera
+                            abierta, perspectiva y movimiento.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- DESTACADO 03 -->
+                <article class="featured-card" data-portfolio-index="4" data-modal-index="1">
+
+                    <div class="featured-image">
+                        <img src="./imagenes/posternosotras.jpg" alt="Serie de posters">
+
+                        <div class="featured-overlay">
+                            <span>VER PROYECTO</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+
+                        <div class="featured-number">03</div>
+                    </div>
+
+                    <div class="featured-info">
+                        <span class="featured-category">POSTERS</span>
+
+                        <h3>Serie Posters</h3>
+
+                        <p>
+                            Tríptico de cartelería gráfica con
+                            diferentes propuestas visuales.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section id="servicios" class="servicios">
+
+        <div class="servicios-encabezado">
+            <span class="servicios-etiqueta">— SERVICIOS</span>
+
+            <h2>LO QUE PUEDO CREAR PARA TI</h2>
+
+            <p>
+                Diseño, imagen y creatividad para transformar ideas
+                en contenido visual.
+            </p>
+            <br>
+        </div>
+
+        <div class="servicios-grid">
+
+            <!-- SERVICIO 1 -->
+            <div class="servicio-card" data-servicio="Ilustraciones">
+
+                <div class="servicio-numero">01</div>
+
+                <div class="servicio-icono">✦</div>
+
+                <h3>ILUSTRACIONES</h3>
+
+                <p>
+                    Creación de ilustraciones básicas, personajes,
+                    dibujos y composiciones digitales.
+                </p>
+
+                <span class="servicio-ver">VER MÁS →</span>
+
+            </div>
+
+
+            <!-- SERVICIO 2 -->
+            <div class="servicio-card" data-servicio="Fotografía">
+
+                <div class="servicio-numero">02</div>
+
+                <div class="servicio-icono">◉</div>
+
+                <h3>FOTOGRAFÍA</h3>
+
+                <p>
+                    Captura y edición de fotografías utilizando
+                    composición, iluminación y creatividad.
+                </p>
+
+                <span class="servicio-ver">VER MÁS →</span>
+
+            </div>
+
+
+            <!-- SERVICIO 3 -->
+            <div class="servicio-card" data-servicio="Edición editorial">
+
+                <div class="servicio-numero">03</div>
+
+                <div class="servicio-icono">▤</div>
+
+                <h3>EDICIÓN EDITORIAL</h3>
+
+                <p>
+                    Diseño y organización visual de documentos,
+                    páginas, revistas y piezas editoriales.
+                </p>
+
+                <span class="servicio-ver">VER MÁS →</span>
+
+            </div>
+
+
+            <!-- SERVICIO 4 -->
+            <div class="servicio-card" data-servicio="Pósters">
+
+                <div class="servicio-numero">04</div>
+
+                <div class="servicio-icono">▣</div>
+
+                <h3>PÓSTERS</h3>
+
+                <p>
+                    Diseño de piezas gráficas llamativas para
+                    comunicar ideas, eventos y proyectos.
+                </p>
+
+                <span class="servicio-ver">VER MÁS →</span>
+
+            </div>
+
+
+            <!-- SERVICIO 5 -->
+            <div class="servicio-card" data-servicio="Manuales de marca">
+
+                <div class="servicio-numero">05</div>
+
+                <div class="servicio-icono">◆</div>
+
+                <h3>MANUALES DE MARCA</h3>
+
+                <p>
+                    Desarrollo de identidad visual, colores,
+                    tipografías, logotipos y aplicaciones.
+                </p>
+
+                <span class="servicio-ver">VER MÁS →</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VENTANA PEQUEÑA DE SERVICIO -->
+    <div id="servicioPopup" class="servicio-popup">
+
+        <div class="servicio-popup-caja">
+
+            <button id="cerrarServicio" class="cerrar-servicio">
+                ×
+            </button>
+
+            <span class="popup-linea">SERVICIO</span>
+
+            <h3 id="popupTitulo">Ilustraciones</h3>
+
+            <p id="popupTexto">
+                Aquí encontrarás información sobre este servicio.
+            </p>
+
+            <button id="popupCerrar" class="popup-boton">
+                CERRAR
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+
+    <section class="portfolio-section">
+        <div class="portfolio-container">
+            <h2 id="portafolio" class="section-title">MI PORTAFOLIO</h2>
+
+            <div class="carousel-box" id="carouselBox">
+                <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+                <div class="carousel-slide" id="carouselSlide">
+                    <img id="slideImg" src="" alt="Imagen de portafolio">
+
+                    <div class="slide-overlay">
+                        <span class="category-tag" id="categoryTag">Categoría</span>
+                        <h3 id="slideTitle">Título de la Categoría</h3>
+                        <p class="click-hint">Haz clic para ver más detalles</p>
+                    </div>
+                </div>
+
+                <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+            </div>
+
+            <div class="carousel-indicators" id="indicatorsContainer"></div>
+        </div>
+    </section>
+
+    <!-- MODAL DE PROYECTOS -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <span class="modal-tag" id="modalTag">Categoría</span>
+            <h3 id="modalTitle">Título del Proyecto</h3>
+            <p id="modalDesc">Descripción completa del proyecto multimedia.</p>
+            <div class="modal-carousel">
+                <button id="modalPrev" class="modal-arrow">‹</button>
+                <div id="modalGallery" class="modal-gallery"></div>
+                <button id="modalNext" class="modal-arrow">›</button>
+            </div>
+            <div id="modalCounter" class="modal-counter"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER Y SECCIÓN DE CONTACTO -->
+    <footer class="footer-section" id="contacto">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <h2 class="footer-logo">DAYANA<span>.</span></h2>
+                <p>¿Tienes un proyecto en mente o quieres trabajar conmigo? Escríbeme y hablemos.</p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com/_daye_28" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="mailto:dayanaespinosa2803@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+573204900286"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-form-box">
+                <h3>ENVÍAME UN MENSAJE</h3>
+                <form class="contact-form" action="https://formspree.io/f/tu-codigo" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="nombre" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">ENVIAR MENSAJE <i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dayana Espinosa. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP CON MOVIMIENTO -->
+    <a href="https://wa.me/573204900286?text=Hola%20Dayana,%20vi%20tu%20portafolio%20y%20quiero%20contactarte."
+        class="whatsapp-float" target="_blank" title="Contáctame por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Archivo JavaScript -->
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
