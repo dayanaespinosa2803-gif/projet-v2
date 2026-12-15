@@ -4,14 +4,14 @@
 
 @font-face {
     font-family: 'Share Tech Mono';
-    src: url('../fonts/ShareTechMono-Regular.ttf') format('truetype');
+    src: url('./fonts/ShareTechMono-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Maximum Voltage';
-    src: url('../fonts/Maximum\ Voltage.otf') format('truetype');
+    src: url('./fonts/Maximum\ Voltage.otf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }

@@ -22,8 +22,8 @@ updateClock();
 const toggleBtn = document.getElementById('togglePortraitBtn');
 const portraitImg = document.getElementById('portraitImg');
 
-const fotoIlustrada = "../imagenes/retrato-animado.png.png";
-const fotoReal = "../imagenes/retratoreal.png";
+const fotoIlustrada = "./imagenes/retrato-animado.png.png";
+const fotoReal = "./imagenes/retratoreal.png";
 
 let esIlustracion = true;
 
@@ -65,38 +65,38 @@ const portfolioData = [
         categoria: "Ilustraciones",
         titulo: "Ilustraciones Digitales",
         descripcion: "Creación de ilustraciones digitales, personajes y composiciones visuales.",
-        imagen: "../imagenes/ilustracionportafolio.png",
+        imagen: "./imagenes/ilustracionportafolio.png",
         tipo: "imagen",
         extras: [
-            "../imagenes/ilustramaray1.jpg",
-            "../imagenes/ilustramaray2.jpg",
-            "../imagenes/clorimetria personaje2.jpg" // Asegúrate de que este nombre coincida con tu archivo real
+            "./imagenes/ilustramaray1.jpg",
+            "./imagenes/ilustramaray2.jpg",
+            "./imagenes/clorimetria personaje2.jpg" // Asegúrate de que este nombre coincida con tu archivo real
         ]
     },
     {
         categoria: "Animación 2D",
         titulo: "Animación 2D",
         descripcion: "Creación de personajes y escenas animadas mediante técnicas de animación 2D.",
-        imagen: "../imagenes/animacionportafolio.png",
+        imagen: "./imagenes/animacionportafolio.png",
         tipo: "video",
         extras: [
-            "../imagenes/animacion1.mp4",
-            "../imagenes/animacion2.mp4",
-            "../imagenes/animacion3.mp4",
-            "../imagenes/animacion4.mp4",
-            "../imagenes/animacion5.mp4",
-            "../imagenes/animacion6.mp4"
+            "./imagenes/animacion1.mp4",
+            "./imagenes/animacion2.mp4",
+            "./imagenes/animacion3.mp4",
+            "./imagenes/animacion4.mp4",
+            "./imagenes/animacion5.mp4",
+            "./imagenes/animacion6.mp4"
         ]
     },
     {
         categoria: "Stop Motion",
         titulo: "Stop Motion",
         descripcion: "Producción de videos stop motion cuadro a cuadro con objetos y escenografías físicas.",
-        imagen: "../imagenes/stopmotionportafolio.png",
+        imagen: "./imagenes/stopmotionportafolio.png",
         tipo: "video",
         extras: [
-            "../imagenes/stopmotion1.mp4",
-            "../imagenes/stopmotion2.mp4"
+            "./imagenes/stopmotion1.mp4",
+            "./imagenes/stopmotion2.mp4"
         ],
         rotaciones: [270, 0]
     },
@@ -104,42 +104,42 @@ const portfolioData = [
         categoria: "Fotografias",
         titulo: "Fotografia",
         descripcion: "Fotografias tomadas por mi e editadas.",
-        imagen: "../imagenes/fotografiasportafolio.png",
+        imagen: "./imagenes/fotografiasportafolio.png",
         tipo: "imagen",
         extras: [
-            "../imagenes/_SNY5204.jpg",
-            "../imagenes/_SNY5210.jpg",
-            "../imagenes/_DSC6208.jpg",
-            "../imagenes/_DSC6436.jpg",
-            "../imagenes/_SNY4757.jpg",
-            "../imagenes/_SNY5112.jpg",
-            "../imagenes/cepillos1.png",
-            "../imagenes/cepillos2.jpg",
-            "../imagenes/ellayyo.jpg",
-            "../imagenes/estacion.jpg",
-            "../imagenes/farolsena.jpg",
-            "../imagenes/gatoamarillo.jpg",
-            "../imagenes/mariapose.jpg",
-            "../imagenes/murillo1.jpg",
-            "../imagenes/NS+Daya.png",
-            "../imagenes/ns400solita.jpg",
-            "../imagenes/nscarretera.jpg",
-            "../imagenes/paisaje1.jpg",
-            "../imagenes/bartolobn.jpg",
-            "../imagenes/cepilloecologico.jpg"
+            "./imagenes/_SNY5204.jpg",
+            "./imagenes/_SNY5210.jpg",
+            "./imagenes/_DSC6208.jpg",
+            "./imagenes/_DSC6436.jpg",
+            "./imagenes/_SNY4757.jpg",
+            "./imagenes/_SNY5112.jpg",
+            "./imagenes/cepillos1.png",
+            "./imagenes/cepillos2.jpg",
+            "./imagenes/ellayyo.jpg",
+            "./imagenes/estacion.jpg",
+            "./imagenes/farolsena.jpg",
+            "./imagenes/gatoamarillo.jpg",
+            "./imagenes/mariapose.jpg",
+            "./imagenes/murillo1.jpg",
+            "./imagenes/NS+Daya.png",
+            "./imagenes/ns400solita.jpg",
+            "./imagenes/nscarretera.jpg",
+            "./imagenes/paisaje1.jpg",
+            "./imagenes/bartolobn.jpg",
+            "./imagenes/cepilloecologico.jpg"
         ]
     },
     {
         categoria: "Posters",
         titulo: "Diseño de Posters",
         descripcion: "Diseño de piezas gráficas y posters con composición visual y comunicación creativa.",
-        imagen: "../imagenes/posterportafolio.png",
+        imagen: "./imagenes/posterportafolio.png",
         tipo: "imagen",
         columnas: 2,
         extras: [
-            "../imagenes/posteranimadoyo.jpg",
-            "../imagenes/posterbartolito.jpg",
-            "../imagenes/posternosotras.jpg"
+            "./imagenes/posteranimadoyo.jpg",
+            "./imagenes/posterbartolito.jpg",
+            "./imagenes/posternosotras.jpg"
         ]
     },
 
@@ -147,11 +147,11 @@ const portfolioData = [
         categoria: "Manual de marca",
         titulo: "Manuales de Marca",
         descripcion: "Desarrollo de identidad visual, colores, tipografías, logotipo y aplicaciones de marca.",
-        imagen: "../imagenes/manualportafolio.png",
+        imagen: "./imagenes/manualportafolio.png",
         tipo: "pdf",
         extras: [
-            "../imagenes/manualfirefly2.pdf",
-            "../imagenes/manualroi1.pdf"
+            "./imagenes/manualfirefly2.pdf",
+            "./imagenes/manualroi1.pdf"
         ],
         pdfTitulos: [
             "Manual de Marca — Firefly",
